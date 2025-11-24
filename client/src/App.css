@@ -1,67 +1,176 @@
 @import url('https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap');
 
-.brand-logo{
+/* Enhanced brand logo styling */
+.brand-logo {
     font-family: 'Grand Hotel', cursive;
-    
+    transition: all 0.3s ease;
 }
 
-.card-heading{
-    font-family: 'Grand Hotel', cursive;
-
+.brand-logo:hover {
+    transform: scale(1.05);
+    text-shadow: 0 2px 8px rgba(228, 80, 12, 0.3);
 }
 
-.collection-item{
+/* Improved card heading */
+.card-heading {
+    font-family: 'Grand Hotel', cursive;
+    color: #e4500c;
+    transition: color 0.3s ease;
+}
+
+.card-heading:hover {
+    color: #ff6b35;
+}
+
+/* Collection item styling */
+.collection-item {
     width: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.auth-card{
+.collection-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Enhanced auth card */
+.auth-card {
     padding: 20px;
     text-align: center;
     max-width: 400px;
     margin: 10px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 
-.mycard{
+.auth-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+/* Card styling */
+.mycard {
     margin-top: 30px;
+    transition: all 0.3s ease;
 }
 
+/* Enhanced input field focus states */
 .input-field input[type=email]:focus {
     border-bottom: 1px solid rgb(228, 80, 12) !important;
     box-shadow: 0 1px 0 0 rgb(228, 80, 12) !important;
+    transition: all 0.3s ease;
 }
 
 .input-field input[type=password]:focus {
     border-bottom: 1px solid rgb(228, 80, 12) !important;
     box-shadow: 0 1px 0 0 rgb(228, 80, 12) !important;
+    transition: all 0.3s ease;
 }
+
 .input-field input[type=text]:focus {
     border-bottom: 1px solid rgb(228, 80, 12) !important;
     box-shadow: 0 1px 0 0 rgb(228, 80, 12) !important;
+    transition: all 0.3s ease;
 }
 
-.gallery{
+/* Enhanced gallery with better responsiveness */
+.gallery {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
+    gap: 15px;
+    padding: 20px;
 }
 
-.item{
+/* Gallery item with hover effects */
+.item {
     width: 30%;
+    min-width: 250px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
+.item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(228, 80, 12, 0.3);
+}
 
-.home-card{
+/* Enhanced home card */
+.home-card {
     max-width: 500px;
     height: max-content;
     margin: 26px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    overflow: hidden;
 }
 
-#toast-container{
-    top:30px !important;
+.home-card:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+/* Toast container positioning */
+#toast-container {
+    top: 30px !important;
     right: 20px !important;
     left: auto !important;
 }
 
-.material-icons:hover{
+/* Interactive material icons */
+.material-icons:hover {
     cursor: pointer;
+    color: #e4500c;
+    transition: color 0.2s ease, transform 0.2s ease;
+    transform: scale(1.2);
+}
+
+/* Smooth button animations */
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Card image styling */
+.card-image img {
+    transition: transform 0.3s ease;
+}
+
+.card-image img:hover {
+    transform: scale(1.02);
+}
+
+/* Responsive design improvements */
+@media (max-width: 768px) {
+    .item {
+        width: 45%;
+        min-width: 150px;
+    }
+    
+    .auth-card {
+        max-width: 90%;
+    }
+    
+    .home-card {
+        max-width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+    .item {
+        width: 100%;
+    }
+    
+    .gallery {
+        padding: 10px;
+        gap: 10px;
+    }
 }
